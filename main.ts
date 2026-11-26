@@ -8,7 +8,7 @@ if (!outDir) {
 }
 
 const roast =
-  "My smart fridge charges five bucks a month for filtered water, which is my tap water in a suit charging me rent to stay cold.";
+  "My smart fridge charges $5/month for filtered water—the water's the same, only the invoice is filtered.";
 
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), roast, "utf8");
